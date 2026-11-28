@@ -27,11 +27,11 @@ export default function Home() {
         </div>
         <figure className="portrait">
           <Image
-            src="/work/samuel-nocita.webp"
-            alt="Samuel Nocita standing on a tree-lined road"
-            width={668}
-            height={1002}
-            sizes="(max-width: 680px) 90vw, (max-width: 980px) 34vw, 380px"
+            src="/work/samuel-nocita-headshot.webp"
+            alt="Studio portrait of Samuel Nocita"
+            width={960}
+            height={960}
+            sizes="(max-width: 700px) 90vw, (max-width: 980px) 34vw, 405px"
             preload
           />
           <figcaption><span className="location-mark" aria-hidden="true" />Based in {site.location}</figcaption>
