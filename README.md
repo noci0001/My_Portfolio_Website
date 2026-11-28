@@ -1,5 +1,7 @@
 # Samuel Nocita · Portfolio
 
+<img src="public/work/samuel-nocita-headshot.webp" alt="Studio portrait of Samuel Nocita" width="144">
+
 The portfolio presents Samuel’s work across backend engineering, systems programming, industrial automation and applied research. The home page contains the professional timeline and project archive. Technical case studies are available at `/work/<slug>`.
 
 ## Run locally
